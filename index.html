@@ -30,10 +30,10 @@
 
 <section id="ko" lang="ko">
 <h1>몽글 합창단 (Moongle Choir) 개인정보처리방침</h1>
-<p class="meta">시행일: 2026년 12월 6일 · 개발자: 이홍권 · 문의: dev.honlee@gmail.com</p>
+<p class="meta">시행일: 2026년 12월 7일 · 개발자: 이홍권 · 문의: dev.honlee@gmail.com</p>
 
 <h2>1. 수집하는 개인정보</h2>
-<p>몽글 합창단은 <strong>어떠한 개인정보도 수집하지 않습니다.</strong> 이름, 이메일, 전화번호, 위치, 연락처, 사진, 기기 식별자, 광고 ID 등 어떤 정보도 요청하거나 수집하지 않으며, 회원가입이나 로그인도 없습니다.</p>
+<p>몽글 합창단은 <strong>사용자가 누구인지 알 수 있는 정보를 수집하지 않습니다.</strong> 이름, 이메일, 전화번호, 위치, 연락처, 사진, 광고 ID를 요청하거나 수집하지 않으며, 회원가입이나 로그인도 없습니다. 기기 밖으로 나가는 정보는 3항의 앱 업데이트 확인에 쓰이는 것뿐입니다.</p>
 
 <h2>2. 기기 안에만 저장하는 정보</h2>
 <p>게임을 이어서 할 수 있도록 다음 정보를 <strong>사용자 기기 안에만</strong> 저장합니다(앱 전용 저장소).</p>
@@ -45,21 +45,28 @@
 <p>기기의 Android 백업 기능이 켜져 있으면 Android 시스템이 이 데이터를 사용자 본인의 Google 계정 백업에 포함할 수 있습니다. 이 백업은 Google이 사용자의 계정에서 관리하며 개발자는 접근할 수 없습니다.</p>
 
 <h2>3. 네트워크 전송</h2>
-<p>게임은 서버와 통신하지 않습니다. 게임에 필요한 그림, 소리, 글꼴은 모두 앱 안에 들어 있으며, 플레이 중 인터넷으로 정보를 보내거나 받지 않습니다.</p>
+<p>게임에 필요한 그림, 소리, 글꼴은 모두 앱 안에 들어 있어 인터넷 없이 플레이할 수 있습니다. 다만 앱을 켤 때 인터넷에 연결되어 있으면, 새 버전이 있는지 확인하려고 앱 업데이트 서버(Expo, 운영사 650 Industries, Inc.)에 접속합니다. 이때 다음 정보가 암호화(HTTPS)되어 전송됩니다.</p>
+<ul>
+  <li>설치 식별자: 앱을 설치할 때 기기에서 무작위로 만든 값입니다. 기기 고유번호나 계정에서 만든 값이 아니며, 사용자가 누구인지 알아내는 데 쓰지 않습니다.</li>
+  <li>앱 정보: 플랫폼, 앱 버전, 지금 적용된 업데이트 번호</li>
+  <li>오류 정보: 업데이트를 적용한 뒤 앱이 실행되지 못했을 때, 그 업데이트 번호와 오류 문구</li>
+  <li>IP 주소: 인터넷에 접속하면 서버에 전달되는 주소</li>
+</ul>
+<p>이 정보는 업데이트를 전달하고, 설치 수와 실패한 업데이트를 집계하는 데에만 씁니다. 광고나 추적에 쓰지 않으며 판매하거나 다른 곳에 공유하지 않습니다. 2항의 게임 기록과 설정은 전송되지 않습니다.</p>
 
 <h2>4. 제3자 서비스</h2>
-<p>광고, 분석(통계), 오류 보고, 소셜 로그인, 결제 등 제3자 SDK를 사용하지 않습니다. 앱에 쓰인 오픈소스 라이브러리(React Native, Expo 등)는 화면 표시, 소리 재생, 진동, 기기 안 저장에만 쓰이며 데이터를 외부로 보내지 않습니다.</p>
+<p>광고, 분석(통계) SDK, 소셜 로그인, 결제 등 제3자 SDK를 사용하지 않습니다. 외부 서비스는 3항의 앱 업데이트 서비스(Expo) 하나뿐이며, Expo는 개발자를 대신해 3항의 정보를 처리합니다. 그 밖의 오픈소스 라이브러리(React Native 등)는 화면 표시, 소리 재생, 진동, 기기 안 저장에만 쓰이며 데이터를 외부로 보내지 않습니다.</p>
 
 <h2>5. 권한</h2>
 <ul>
   <li>진동(VIBRATE): 햅틱 효과</li>
   <li>오디오 설정 변경(MODIFY_AUDIO_SETTINGS): 효과음·음악 재생</li>
-  <li>그 밖에 Android와 소리 재생 라이브러리가 기본으로 넣는 일반 권한(인터넷, 네트워크 상태 확인, 재생 중 절전 방지)이 있으나, 게임은 이를 이용해 정보를 주고받지 않습니다.</li>
+  <li>인터넷, 네트워크 상태 확인: 3항의 앱 업데이트 확인. 재생 중 절전 방지: 소리 재생. 게임은 이 권한으로 그 밖의 정보를 주고받지 않습니다.</li>
 </ul>
 <p>마이크, 위치, 연락처, 사진, 저장공간 권한은 사용하지 않습니다.</p>
 
 <h2>6. 아동</h2>
-<p>이 게임은 누구의 개인정보도 수집하지 않으며, 아동의 개인정보도 마찬가지입니다.</p>
+<p>이 게임은 3항의 정보 말고는 누구에게서도 정보를 수집하지 않으며, 아동도 마찬가지입니다.</p>
 
 <h2>7. 변경</h2>
 <p>이 방침이 바뀌면 이 페이지에 새 시행일과 함께 게시합니다.</p>
@@ -70,10 +77,10 @@
 
 <section id="en" lang="en">
 <h1>Moongle Choir Privacy Policy</h1>
-<p class="meta">Effective date: December 6, 2026 · Developer: 이홍권 · Contact: dev.honlee@gmail.com</p>
+<p class="meta">Effective date: December 7, 2026 · Developer: 이홍권 · Contact: dev.honlee@gmail.com</p>
 
 <h2>1. Information we collect</h2>
-<p>Moongle Choir <strong>does not collect any personal information.</strong> We do not ask for or collect your name, email, phone number, location, contacts, photos, device identifiers or advertising ID. There are no accounts and no sign-in.</p>
+<p>Moongle Choir <strong>does not collect information that identifies you.</strong> We do not ask for or collect your name, email, phone number, location, contacts, photos or advertising ID. There are no accounts and no sign-in. The only information that leaves your device is what the app update check in section 3 uses.</p>
 
 <h2>2. Information stored only on your device</h2>
 <p>To let you continue playing, the game stores the following <strong>only on your device</strong> (in the app's private storage):</p>
@@ -85,21 +92,28 @@
 <p>If Android backup is turned on for your device, the Android system may include this data in your own Google account backup. That backup is managed by Google in your account, and the developer cannot access it.</p>
 
 <h2>3. Network</h2>
-<p>The game does not communicate with any server. All pictures, sounds and fonts are included in the app, and nothing is sent or received over the internet while you play.</p>
+<p>All pictures, sounds and fonts are included in the app, so you can play without an internet connection. When the app starts while your device is online, it contacts the app update server (Expo, operated by 650 Industries, Inc.) to check for a new version. The following is sent, encrypted over HTTPS:</p>
+<ul>
+  <li>Installation identifier: a random value generated on your device when the app is installed. It is not derived from a hardware or account identifier and is not used to find out who you are.</li>
+  <li>App information: platform, app version and the update currently applied</li>
+  <li>Error information: if the app failed to start after an update, the ID of that update and the error text</li>
+  <li>IP address: the address every internet request exposes to the server</li>
+</ul>
+<p>This information is used only to deliver updates and to count installations and failed updates. It is not used for advertising or tracking, and it is not sold or shared with anyone else. The game progress and settings in section 2 are not sent.</p>
 
 <h2>4. Third parties</h2>
-<p>We do not use any third-party SDKs for advertising, analytics, crash reporting, social login or payments. The open-source libraries in the app (such as React Native and Expo) are used only for display, sound, vibration and on-device storage, and do not send data anywhere.</p>
+<p>We do not use any third-party SDKs for advertising, analytics, social login or payments. The only external service is the app update service (Expo) described in section 3; Expo processes that information on the developer's behalf. The other open-source libraries in the app (such as React Native) are used only for display, sound, vibration and on-device storage, and do not send data anywhere.</p>
 
 <h2>5. Permissions</h2>
 <ul>
   <li>Vibrate (VIBRATE): haptic feedback</li>
   <li>Modify audio settings (MODIFY_AUDIO_SETTINGS): playing music and sound effects</li>
-  <li>Standard permissions added by Android and the audio library (internet, network state, prevent sleep during playback) are present, but the game does not use them to send or receive information.</li>
+  <li>Internet and network state: the app update check in section 3. Prevent sleep during playback: playing sound. The game does not use these permissions to send or receive anything else.</li>
 </ul>
 <p>The app does not use the microphone, location, contacts, photos or storage permissions.</p>
 
 <h2>6. Children</h2>
-<p>The game collects no personal information from anyone, including children.</p>
+<p>Apart from the information in section 3, the game collects no information from anyone, including children.</p>
 
 <h2>7. Changes</h2>
 <p>If this policy changes, the new version will be posted on this page with a new effective date.</p>
